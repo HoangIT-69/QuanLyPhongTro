@@ -1,0 +1,135 @@
+<div class="contract-stats">
+  <div class="stat-box total">
+    <mat-icon class="stat-icon total">receipt_long</mat-icon>
+    <div class="stat-label">Tổng hóa đơn</div>
+    <div class="stat-value">{{ bills.length }}</div>
+  </div>
+  <div class="stat-box available">
+    <mat-icon class="stat-icon available">check_circle</mat-icon>
+    <div class="stat-label">Đã thanh toán</div>
+    <div class="stat-value">{{ paidBills }}</div>
+  </div>
+  <div class="stat-box rented">
+    <mat-icon class="stat-icon rented">pending</mat-icon>
+    <div class="stat-label">Chưa thanh toán</div>
+    <div class="stat-value">{{ unpaidBills }}</div>
+  </div>
+</div>
+
+<div class="header-vertical">
+  <h2>QUẢN LÝ HÓA ĐƠN</h2>
+  <button mat-raised-button color="primary" (click)="openAddBill()">
+    <mat-icon>add</mat-icon> Thêm hóa đơn
+  </button>
+</div>
+
+<mat-table [dataSource]="bills" class="mat-elevation-z2">
+  <ng-container matColumnDef="billId">
+    <mat-header-cell *matHeaderCellDef> Mã hóa đơn </mat-header-cell>
+    <mat-cell *matCellDef="let b"> {{b.billId}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="roomName">
+    <mat-header-cell *matHeaderCellDef> Phòng </mat-header-cell>
+    <mat-cell *matCellDef="let b"> {{b.contract?.room?.roomName || '---'}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="tenantName">
+    <mat-header-cell *matHeaderCellDef> Khách thuê </mat-header-cell>
+    <mat-cell *matCellDef="let b"> {{b.contract?.tenant?.fullName || '---'}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="billType">
+    <mat-header-cell *matHeaderCellDef> Loại </mat-header-cell>
+    <mat-cell *matCellDef="let b"> {{b.billType}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="oldIndex">
+    <mat-header-cell *matHeaderCellDef> Chỉ số cũ </mat-header-cell>
+    <mat-cell *matCellDef="let b"> {{b.oldIndex}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="newIndex">
+    <mat-header-cell *matHeaderCellDef> Chỉ số mới </mat-header-cell>
+    <mat-cell *matCellDef="let b"> {{b.newIndex}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="amount">
+    <mat-header-cell *matHeaderCellDef> Số tiền </mat-header-cell>
+    <mat-cell *matCellDef="let b"> {{b.amount | number}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="billDate">
+    <mat-header-cell *matHeaderCellDef> Tháng/Năm </mat-header-cell>
+    <mat-cell *matCellDef="let b">
+      {{b.billMonth < 10 ? '0' + b.billMonth : b.billMonth}}/{{b.billYear}}
+    </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="status">
+    <mat-header-cell *matHeaderCellDef> Trạng thái </mat-header-cell>
+    <mat-cell *matCellDef="let b">
+      <span [ngClass]="{'active': b.status === 'Paid', 'ended': b.status !== 'Paid'}">
+        {{ b.status === 'Paid' ? 'Đã thanh toán' : 'Chưa thanh toán' }}
+      </span>
+    </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="createdAt">
+    <mat-header-cell *matHeaderCellDef> Ngày tạo </mat-header-cell>
+    <mat-cell *matCellDef="let b"> {{b.createdAt | date:'dd/MM/yyyy HH:mm'}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="actions">
+    <mat-header-cell *matHeaderCellDef> Hành động </mat-header-cell>
+    <mat-cell *matCellDef="let b">
+      <button mat-icon-button color="accent" (click)="openEditBill(b)">
+        <mat-icon>edit</mat-icon>
+      </button>
+      <button mat-icon-button color="warn" (click)="deleteBill(b)">
+        <mat-icon>delete</mat-icon>
+      </button>
+    </mat-cell>
+  </ng-container>
+  <mat-header-row *matHeaderRowDef="displayedColumns"></mat-header-row>
+  <mat-row *matRowDef="let row; columns: displayedColumns;"></mat-row>
+</mat-table>
+
+<!-- Form thêm/sửa hóa đơn -->
+<div *ngIf="showForm" class="contract-form-overlay">
+  <div class="contract-form">
+    <h3>{{ isEdit ? 'Sửa hóa đơn' : 'Thêm hóa đơn mới' }}</h3>
+    <form (ngSubmit)="saveBill()">
+      <mat-form-field appearance="outline">
+        <mat-label>Hợp đồng</mat-label>
+        <input matInput type="number" [(ngModel)]="formBill.contractId" name="contractId" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Loại hóa đơn</mat-label>
+        <input matInput [(ngModel)]="formBill.billType" name="billType" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Chỉ số cũ</mat-label>
+        <input matInput type="number" [(ngModel)]="formBill.oldIndex" name="oldIndex">
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Chỉ số mới</mat-label>
+        <input matInput type="number" [(ngModel)]="formBill.newIndex" name="newIndex">
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Số tiền</mat-label>
+        <input matInput type="number" [(ngModel)]="formBill.amount" name="amount" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Tháng</mat-label>
+        <input matInput type="number" [(ngModel)]="formBill.billMonth" name="billMonth" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Năm</mat-label>
+        <input matInput type="number" [(ngModel)]="formBill.billYear" name="billYear" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Trạng thái</mat-label>
+        <mat-select [(ngModel)]="formBill.status" name="status" required>
+          <mat-option value="Paid">Đã thanh toán</mat-option>
+          <mat-option value="Unpaid">Chưa thanh toán</mat-option>
+        </mat-select>
+      </mat-form-field>
+      <div class="form-actions">
+        <button mat-raised-button color="primary" type="submit">{{ isEdit ? 'Lưu' : 'Thêm' }}</button>
+        <button mat-button type="button" (click)="showForm = false">Hủy</button>
+      </div>
+      <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+    </form>
+  </div>
+</div>

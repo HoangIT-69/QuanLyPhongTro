@@ -1,0 +1,54 @@
+.dashboard-container {
+  height: 100vh;
+  min-height: 100vh;
+  background: #f5f6fa;
+}
+
+.dashboard-sidenav {
+  width: 250px;
+  background: linear-gradient(135deg, #283593 0%, #5c6bc0 100%);
+  color: #fff;
+  box-shadow: 2px 0 8px rgba(40,53,147,0.1);
+  height: 100vh;
+  min-height: 100vh;
+  overflow: auto;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  padding-top: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+  padding: 32px 0 16px 0;
+  letter-spacing: 1px;
+}
+
+.logo-icon {
+  font-size: 32px;
+  margin-right: 10px;
+}
+
+mat-list-item {
+  cursor: pointer;
+  color: #fff;
+  border-radius: 8px;
+  margin: 4px 0;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  height: 48px;
+}
+
+  mat-list-item.active, mat-list-item:hover {
+    background: rgba(255,255,255,0.15);
+  }
+
+mat-icon[matListIcon] {
+  margin-right: 16px;
+  font-size: 24px;
+  vertical-align: middle;
+}

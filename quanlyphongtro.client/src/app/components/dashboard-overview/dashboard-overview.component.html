@@ -1,0 +1,29 @@
+<div class="overview-cards">
+  <mat-card class="overview-card">
+    <mat-card-header>
+      <mat-icon class="overview-icon" color="primary">meeting_room</mat-icon>
+      <mat-card-title>Phòng còn trống</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <div class="overview-value">{{ emptyRooms }}</div>
+    </mat-card-content>
+  </mat-card>
+  <mat-card class="overview-card">
+    <mat-card-header>
+      <mat-icon class="overview-icon" color="primary">assignment</mat-icon>
+      <mat-card-title>Hợp đồng đang hoạt động</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <div class="overview-value">{{ activeContracts }}</div>
+    </mat-card-content>
+  </mat-card>
+  <mat-card class="overview-card">
+    <mat-card-header>
+      <mat-icon class="overview-icon" color="primary">attach_money</mat-icon>
+      <mat-card-title>Doanh thu tháng này</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <div class="overview-value"> {{ revenueThisMonth | number:'1.0-0' }} <span style="font-size:20px;">đ</span></div>
+    </mat-card-content>
+  </mat-card>
+</div>

@@ -1,0 +1,55 @@
+<mat-sidenav-container class="dashboard-container">
+  <!-- Sidebar -->
+  <mat-sidenav mode="side" opened class="dashboard-sidenav">
+    <div class="logo">
+      <mat-icon class="logo-icon">home_work</mat-icon>
+      <span>Quản Lý Phòng Trọ</span>
+    </div>
+    <mat-nav-list>
+      <mat-list-item *ngFor="let item of menu" (click)="selectMenu(item.route)" [class.active]="selectedMenu === item.route">
+        <mat-icon matListIcon>{{item.icon}}</mat-icon>
+        <span matLine>{{item.label}}</span>
+      </mat-list-item>
+    </mat-nav-list>
+  </mat-sidenav>
+
+  <!-- Main content -->
+  <mat-sidenav-content class="dashboard-content">
+    <!-- Header -->
+    <mat-toolbar color="primary" class="dashboard-header">
+      <span class="spacer"></span>
+      <button mat-button [matMenuTriggerFor]="userMenu">
+        <mat-icon>account_circle</mat-icon>
+        <span>Xin chào, {{ userName }}</span>
+      </button>
+      <mat-menu #userMenu="matMenu">
+        <button mat-menu-item (click)="viewProfile()">
+          <mat-icon>person</mat-icon>
+          Thông tin tài khoản
+        </button>
+        <button mat-menu-item (click)="changeProfile()">
+          <mat-icon>edit</mat-icon>
+          Đổi thông tin
+        </button>
+        <button mat-menu-item (click)="changePassword()">
+          <mat-icon>lock</mat-icon>
+          Đổi mật khẩu
+        </button>
+        <button mat-menu-item (click)="logout()">
+          <mat-icon>logout</mat-icon>
+          Đăng xuất
+        </button>
+      </mat-menu>
+    </mat-toolbar>
+
+    <!-- Nội dung động -->
+    <div class="dashboard-main">
+      <app-dashboard-overview *ngIf="selectedMenu === 'overview'"></app-dashboard-overview>
+      <app-room-management *ngIf="selectedMenu === 'rooms'"></app-room-management>
+      <app-contract-management *ngIf="selectedMenu === 'contracts'"></app-contract-management>
+      <app-tenant-management *ngIf="selectedMenu === 'tenants'"></app-tenant-management>
+      <app-bill-management *ngIf="selectedMenu === 'bills'"></app-bill-management>
+      <!-- Các component khác -->
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:61549",
+"RedirectUrl": "",
+"LaunchCommand": "npm start",
+"WorkingDirectory": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\..\\quanlyphongtro.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

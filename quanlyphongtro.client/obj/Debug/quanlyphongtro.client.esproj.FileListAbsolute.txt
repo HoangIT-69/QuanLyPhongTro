@@ -1,0 +1,1 @@
+D:\.net\QuanLyPhongTro\quanlyphongtro.client\obj\Debug\quanlyphongtro.client.esproj.CoreCompileInputs.cache

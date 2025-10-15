@@ -1,0 +1,173 @@
+<!-- Thống kê -->
+<div class="contract-stats">
+  <div class="stat-box total">
+    <mat-icon class="stat-icon total">groups</mat-icon>
+    <div class="stat-label">Tổng khách thuê</div>
+    <div class="stat-value">{{ totalTenants }}</div>
+  </div>
+  <div class="stat-box available">
+    <mat-icon class="stat-icon available">male</mat-icon>
+    <div class="stat-label">Nam</div>
+    <div class="stat-value">{{ maleTenants }}</div>
+  </div>
+  <div class="stat-box rented">
+    <mat-icon class="stat-icon rented">female</mat-icon>
+    <div class="stat-label">Nữ</div>
+    <div class="stat-value">{{ femaleTenants }}</div>
+  </div>
+</div>
+
+<div class="header-vertical">
+  <h2>QUẢN LÝ KHÁCH THUÊ</h2>
+  <button mat-raised-button color="primary" (click)="openAddTenant()">
+    <mat-icon>person_add</mat-icon> Thêm khách thuê
+  </button>
+</div>
+
+<mat-table [dataSource]="tenants" class="mat-elevation-z2">
+  <ng-container matColumnDef="fullName">
+    <mat-header-cell *matHeaderCellDef> Họ tên </mat-header-cell>
+    <mat-cell *matCellDef="let t"> {{t.fullName}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="phone">
+    <mat-header-cell *matHeaderCellDef> SĐT </mat-header-cell>
+    <mat-cell *matCellDef="let t"> {{t.phone}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="email">
+    <mat-header-cell *matHeaderCellDef> Email </mat-header-cell>
+    <mat-cell *matCellDef="let t"> {{t.email}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="identityNumber">
+    <mat-header-cell *matHeaderCellDef> CMND/CCCD </mat-header-cell>
+    <mat-cell *matCellDef="let t"> {{t.identityNumber}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="address">
+    <mat-header-cell *matHeaderCellDef> Địa chỉ </mat-header-cell>
+    <mat-cell *matCellDef="let t"> {{t.address}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="gender">
+    <mat-header-cell *matHeaderCellDef> Giới tính </mat-header-cell>
+    <mat-cell *matCellDef="let t"> {{t.gender}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="dateOfBirth">
+    <mat-header-cell *matHeaderCellDef> Ngày sinh </mat-header-cell>
+    <mat-cell *matCellDef="let t"> {{t.dateOfBirth | date:'dd/MM/yyyy'}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="createdAt">
+    <mat-header-cell *matHeaderCellDef> Ngày tạo </mat-header-cell>
+    <mat-cell *matCellDef="let t"> {{t.createdAt | date:'dd/MM/yyyy HH:mm'}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="actions">
+    <mat-header-cell *matHeaderCellDef> Hành động </mat-header-cell>
+    <mat-cell *matCellDef="let t">
+      <button mat-icon-button color="accent" (click)="openEditTenant(t); $event.stopPropagation()">
+        <mat-icon>edit</mat-icon>
+      </button>
+      <button mat-icon-button color="warn" (click)="deleteTenant(t); $event.stopPropagation()">
+        <mat-icon>delete</mat-icon>
+      </button>
+    </mat-cell>
+  </ng-container>
+  <mat-header-row *matHeaderRowDef="displayedColumns"></mat-header-row>
+  <mat-row *matRowDef="let row; columns: displayedColumns;"
+           (click)="showUserDetail(row)"
+           style="cursor:pointer"></mat-row>
+</mat-table>
+
+<!-- Popup xem tài khoản user (ĐẶT NGOÀI FORM) -->
+<div *ngIf="showUserInfo && selectedUser" class="contract-form-overlay">
+  <div class="contract-form">
+    <h3>Thông tin tài khoản</h3>
+    <div class="form-grid">
+      <mat-form-field appearance="outline">
+        <mat-label>Tên đăng nhập</mat-label>
+        <input matInput [value]="selectedUser.userName" readonly>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Mật khẩu (hash)</mat-label>
+        <input matInput [value]="selectedUser.passwordHash" readonly>
+      </mat-form-field>
+    </div>
+    <div class="form-actions">
+      <button mat-raised-button color="primary" (click)="closeUserInfo()">Đóng</button>
+    </div>
+  </div>
+</div>
+
+<!-- Form thêm/sửa tenant -->
+<div *ngIf="showForm" class="contract-form-overlay">
+  <div class="contract-form">
+    <h3>{{ isEdit ? 'Sửa khách thuê' : 'Thêm khách thuê mới' }}</h3>
+    <form (ngSubmit)="saveTenant()">
+      <div class="form-grid">
+        <mat-form-field appearance="outline">
+          <mat-label>Họ tên</mat-label>
+          <input matInput [(ngModel)]="formTenant.fullName" name="fullName" required>
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Số điện thoại</mat-label>
+          <input matInput [(ngModel)]="formTenant.phone" name="phone" required>
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Email</mat-label>
+          <input matInput [(ngModel)]="formTenant.email" name="email" required>
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>CMND/CCCD</mat-label>
+          <input matInput [(ngModel)]="formTenant.identityNumber" name="identityNumber">
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Địa chỉ</mat-label>
+          <input matInput [(ngModel)]="formTenant.address" name="address">
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Giới tính</mat-label>
+          <mat-select [(ngModel)]="formTenant.gender" name="gender">
+            <mat-option value="">--Chọn--</mat-option>
+            <mat-option value="Nam">Nam</mat-option>
+            <mat-option value="Nữ">Nữ</mat-option>
+            <mat-option value="Khác">Khác</mat-option>
+          </mat-select>
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Ngày sinh</mat-label>
+          <input matInput [matDatepicker]="picker1" [(ngModel)]="formTenant.dateOfBirth" name="dateOfBirth">
+          <mat-datepicker-toggle matSuffix [for]="picker1"></mat-datepicker-toggle>
+          <mat-datepicker #picker1></mat-datepicker>
+        </mat-form-field>
+      </div>
+
+      <!-- Thông tin tài khoản user (chỉ khi thêm mới) -->
+      <ng-container *ngIf="!isEdit">
+        <div class="form-grid">
+          <mat-form-field appearance="outline">
+            <mat-label>Tên đăng nhập</mat-label>
+            <input matInput [(ngModel)]="formUser.userName" name="userName" required>
+          </mat-form-field>
+          <mat-form-field appearance="outline">
+            <mat-label>Mật khẩu</mat-label>
+            <input matInput [(ngModel)]="formUser.password" name="password" type="password" required>
+          </mat-form-field>
+          <mat-form-field appearance="outline">
+            <mat-label>Email tài khoản</mat-label>
+            <input matInput [(ngModel)]="formUser.email" name="userEmail" required>
+          </mat-form-field>
+          <mat-form-field appearance="outline">
+            <mat-label>SĐT tài khoản</mat-label>
+            <input matInput [(ngModel)]="formUser.phone" name="userPhone" required>
+          </mat-form-field>
+          <mat-form-field appearance="outline">
+            <mat-label>Họ tên tài khoản</mat-label>
+            <input matInput [(ngModel)]="formUser.fullName" name="userFullName" required>
+          </mat-form-field>
+        </div>
+      </ng-container>
+
+      <div class="form-actions">
+        <button mat-raised-button color="primary" type="submit">{{ isEdit ? 'Lưu' : 'Thêm' }}</button>
+        <button mat-button type="button" (click)="cancelForm()">Hủy</button>
+      </div>
+      <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+    </form>
+  </div>
+</div>

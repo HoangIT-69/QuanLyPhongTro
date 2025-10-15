@@ -1,0 +1,116 @@
+<div class="contract-stats">
+  <div class="stat-box total">
+    <mat-icon class="stat-icon total">assignment</mat-icon>
+    <div class="stat-label">Tổng hợp đồng</div>
+    <div class="stat-value">{{ totalContracts }}</div>
+  </div>
+  <div class="stat-box available">
+    <mat-icon class="stat-icon available">check_circle</mat-icon>
+    <div class="stat-label">Đang hoạt động</div>
+    <div class="stat-value">{{ activeContracts }}</div>
+  </div>
+  <div class="stat-box rented">
+    <mat-icon class="stat-icon rented">event_busy</mat-icon>
+    <div class="stat-label">Đã kết thúc</div>
+    <div class="stat-value">{{ endedContracts }}</div>
+  </div>
+</div>
+
+<div class="header-vertical">
+  <h2>QUẢN LÝ HỢP ĐỒNG</h2>
+  <button mat-raised-button color="primary" (click)="openAddContract()">
+    <mat-icon>add</mat-icon> Thêm hợp đồng
+  </button>
+</div>
+
+<mat-table [dataSource]="contracts" class="mat-elevation-z2">
+  <ng-container matColumnDef="room">
+    <mat-header-cell *matHeaderCellDef> Phòng </mat-header-cell>
+    <mat-cell *matCellDef="let c"> {{c.room?.roomName}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="tenant">
+    <mat-header-cell *matHeaderCellDef> Khách thuê </mat-header-cell>
+    <mat-cell *matCellDef="let c"> {{c.tenant?.fullName}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="startDate">
+    <mat-header-cell *matHeaderCellDef> Ngày bắt đầu </mat-header-cell>
+    <mat-cell *matCellDef="let c"> {{c.startDate | date:'dd/MM/yyyy'}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="endDate">
+    <mat-header-cell *matHeaderCellDef> Ngày kết thúc </mat-header-cell>
+    <mat-cell *matCellDef="let c"> {{c.endDate ? (c.endDate | date:'dd/MM/yyyy') : '-' }} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="deposit">
+    <mat-header-cell *matHeaderCellDef> Tiền cọc </mat-header-cell>
+    <mat-cell *matCellDef="let c"> {{c.deposit | number}} đ </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="status">
+    <mat-header-cell *matHeaderCellDef> Trạng thái </mat-header-cell>
+    <mat-cell *matCellDef="let c">
+      <span [ngClass]="{'active': c.status === 'Active', 'ended': c.status === 'Ended'}">
+        {{ c.status === 'Active' ? 'Đang hoạt động' : 'Đã kết thúc' }}
+      </span>
+    </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="actions">
+    <mat-header-cell *matHeaderCellDef> Hành động </mat-header-cell>
+    <mat-cell *matCellDef="let c">
+      <button mat-icon-button color="accent" (click)="openEditContract(c)">
+        <mat-icon>edit</mat-icon>
+      </button>
+      <button mat-icon-button color="warn" (click)="deleteContract(c)">
+        <mat-icon>delete</mat-icon>
+      </button>
+    </mat-cell>
+  </ng-container>
+  <mat-header-row *matHeaderRowDef="displayedColumns"></mat-header-row>
+  <mat-row *matRowDef="let row; columns: displayedColumns;"></mat-row>
+</mat-table>
+
+<!-- Form thêm/sửa hợp đồng -->
+<div *ngIf="showForm" class="contract-form-overlay">
+  <div class="contract-form">
+    <h3>{{ isEdit ? 'Sửa hợp đồng' : 'Thêm hợp đồng mới' }}</h3>
+    <form (ngSubmit)="saveContract()">
+      <mat-form-field appearance="outline">
+        <mat-label>Phòng</mat-label>
+        <mat-select [(ngModel)]="formContract.roomId" name="roomId" required>
+          <mat-option *ngFor="let r of rooms" [value]="r.roomId">{{ r.roomName }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Khách thuê</mat-label>
+        <mat-select [(ngModel)]="formContract.tenantId" name="tenantId" required>
+          <mat-option *ngFor="let t of tenants" [value]="t.tenantId">{{ t.fullName }}</mat-option>
+        </mat-select>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Ngày bắt đầu</mat-label>
+        <input matInput [matDatepicker]="picker1" [(ngModel)]="formContract.startDate" name="startDate" required>
+        <mat-datepicker-toggle matSuffix [for]="picker1"></mat-datepicker-toggle>
+        <mat-datepicker #picker1></mat-datepicker>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Ngày kết thúc</mat-label>
+        <input matInput [matDatepicker]="picker2" [(ngModel)]="formContract.endDate" name="endDate">
+        <mat-datepicker-toggle matSuffix [for]="picker2"></mat-datepicker-toggle>
+        <mat-datepicker #picker2></mat-datepicker>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Tiền cọc</mat-label>
+        <input matInput type="number" [(ngModel)]="formContract.deposit" name="deposit" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Trạng thái</mat-label>
+        <mat-select [(ngModel)]="formContract.status" name="status">
+          <mat-option value="Active">Đang hoạt động</mat-option>
+          <mat-option value="Ended">Đã kết thúc</mat-option>
+        </mat-select>
+      </mat-form-field>
+      <div class="form-actions">
+        <button mat-raised-button color="primary" type="submit">{{ isEdit ? 'Lưu' : 'Thêm' }}</button>
+        <button mat-button type="button" (click)="cancelForm()">Hủy</button>
+      </div>
+    </form>
+  </div>
+</div>

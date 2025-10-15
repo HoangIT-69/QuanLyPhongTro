@@ -1,0 +1,6 @@
+@QuanLyPhongTro.Server_HostAddress = http://localhost:5017
+
+GET {{QuanLyPhongTro.Server_HostAddress}}/api/rooms
+Accept: application/json
+
+###

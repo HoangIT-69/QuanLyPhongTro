@@ -1,0 +1,1470 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net\\QuanLyPhongTro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\contract.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\contract.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\contract.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\contract.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\payment.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\payment.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\controllers\\billcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\controllers\\billcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\tenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\tenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\bill.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\bill.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\bill.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\bill.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\room.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\room.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\tenant.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\tenant.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\payment.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\payment.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\tenant.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\tenant.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\room.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\room.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250811072443_XinEm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QuanLyPhongTro.Server\\Migrations\\20250811072443_XinEm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\user.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\user.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\services\\user.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\services\\user.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\controllers\\contractcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\controllers\\tenantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\controllers\\tenantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\login\\login.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\app.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\app.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\app.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\app.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\app.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\app.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\main.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\main.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\app.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\app.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\app.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\app.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\app-routing.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\app-routing.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\login\\login.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\login\\login.component.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\aspnetcore-https.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\aspnetcore-https.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\karma.conf.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\karma.conf.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\angular.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\angular.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\app\\pages\\login\\login.component.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\src\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\src\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.client\\quanlyphongtro.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4891C6F4-B3D3-F8C7-1990-D41F73FC878E}|quanlyphongtro.client\\quanlyphongtro.client.esproj|solutionrelative:quanlyphongtro.client\\quanlyphongtro.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\migrations\\20250731094454_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\migrations\\20250731094454_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\migrations\\20250806090328_updateroomcontractsnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\migrations\\20250806090328_updateroomcontractsnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\migrations\\20250807092112_updatetenant3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\migrations\\20250807092112_updatetenant3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\migrations\\20250807084655_updatetenant2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\migrations\\20250807084655_updatetenant2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|d:\\.net\\quanlyphongtro\\quanlyphongtro.server\\migrations\\20250807080306_updatecontractnavigationnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F69BFC3-ACAF-46EA-8D2F-A49F17ECC0F5}|QuanLyPhongTro.Server\\QuanLyPhongTro.Server.csproj|solutionrelative:quanlyphongtro.server\\migrations\\20250807080306_updatecontractnavigationnullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "app-routing.module.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app-routing.module.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\app-routing.module.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app-routing.module.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\app-routing.module.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-01T07:46:10.447Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "contract.service.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\contract.service.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\contract.service.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\contract.service.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\contract.service.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-07T07:46:59.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "bill-management.component.html",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.html",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.html",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.html*",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.html*",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAuwFUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-11T07:48:45.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "payment.service.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\payment.service.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\payment.service.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\payment.service.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\payment.service.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-11T07:56:15.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "contract.service.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\contract.service.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\contract.service.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\contract.service.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\contract.service.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-11T07:41:13.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "bill-management.component.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.ts*",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.ts*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-11T07:47:26.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bill.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Bill.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\Bill.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Bill.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\Bill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:25:53.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BillController.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\BillController.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Controllers\\BillController.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\BillController.cs*",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Controllers\\BillController.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T14:14:06.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Contract.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\Contract.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Contract.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\Contract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:24:14.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\Room.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Room.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:53:50.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Tenant.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Tenant.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\Tenant.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Tenant.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\Tenant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:28:04.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\User.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\User.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:51:40.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "bill.service.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\bill.service.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\bill.service.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\bill.service.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\bill.service.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-11T07:43:02.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "bill.service.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\bill.service.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\bill.service.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\bill.service.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\bill.service.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-11T08:11:17.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "tenant.service.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\tenant.service.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\tenant.service.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\tenant.service.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\tenant.service.ts",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-07T07:54:46.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "room.service.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\room.service.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\room.service.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\room.service.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\room.service.ts",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwB4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-04T09:00:37.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "payment.service.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\payment.service.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\payment.service.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\payment.service.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\payment.service.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-11T07:45:25.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "tenant.service.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\tenant.service.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\tenant.service.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\tenant.service.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\tenant.service.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-08T08:35:47.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "room.service.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\room.service.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\room.service.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\room.service.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\room.service.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-04T09:00:33.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "bill-management.component.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.css",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAUwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-11T08:03:09.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "bill-management.component.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\bill-management\\bill-management.component.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-11T07:47:26.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "contract-management.component.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.css",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAuwHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-07T07:49:52.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "room-management.component.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.css",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAUwHMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-06T08:05:45.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "contract-management.component.html",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.html",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.html",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.html",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.html",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAuwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-11T07:59:03.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "admin-dashboard.component.html",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.html",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.html",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.html",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.html",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwDUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-05T08:41:59.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "admin-dashboard.component.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.ts",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-05T08:41:46.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Controllers\\PaymentController.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T14:24:32.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\Payment.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Payment.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:26:31.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250811072443_XinEm.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250811072443_XinEm.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Migrations\\20250811072443_XinEm.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250811072443_XinEm.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Migrations\\20250811072443_XinEm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T07:24:43.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "user.service.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\user.service.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\user.service.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\user.service.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\user.service.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-08T09:01:04.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\UserDTO.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\UserDTO.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\UserDTO.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:26:22.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\UserController.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwCwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T14:17:10.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\UserRole.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\UserRole.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\UserRole.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:53:15.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "user.service.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\user.service.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\services\\user.service.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\services\\user.service.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\services\\user.service.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-08T08:34:56.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "tenant-management.component.html",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.html",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.html",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.html",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.html",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAUwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-07T08:43:31.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "tenant-management.component.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.ts",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAwLAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-07T08:41:59.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "room-management.component.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.ts",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-06T08:04:56.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ContractController.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\ContractController.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Controllers\\ContractController.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\ContractController.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Controllers\\ContractController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T14:13:00.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Controllers\\NotificationController.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Controllers\\NotificationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T14:24:14.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Controllers\\RoomController.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Controllers\\RoomController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAmwCoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:06:02.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TenantController.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\TenantController.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Controllers\\TenantController.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\TenantController.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Controllers\\TenantController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T14:11:18.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UserRoleController.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\UserRoleController.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Controllers\\UserRoleController.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\UserRoleController.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Controllers\\UserRoleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T14:25:01.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Program.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Program.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:16:51.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "tenant-management.component.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-07T08:41:59.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "tenant-management.component.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\tenant-management\\tenant-management.component.css",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAI0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-07T09:30:03.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "contract-management.component.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.ts",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAQwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-07T07:49:28.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "contract-management.component.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\contract-management\\contract-management.component.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-07T08:05:51.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "login.component.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\login\\login.component.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\login\\login.component.ts",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-04T09:00:58.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "room-management.component.html",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.html",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.html",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.html",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-06T08:05:30.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "20250807092112_UpdateTenant3.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250807092112_UpdateTenant3.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Migrations\\20250807092112_UpdateTenant3.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250807092112_UpdateTenant3.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Migrations\\20250807092112_UpdateTenant3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T09:21:12.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "app.component.html",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.component.html",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\app.component.html",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.component.html",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\app.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-04T08:44:52.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "20250807084655_UpdateTenant2.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250807084655_UpdateTenant2.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Migrations\\20250807084655_UpdateTenant2.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250807084655_UpdateTenant2.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Migrations\\20250807084655_UpdateTenant2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T08:46:55.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\Role.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Role.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:52:30.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\appsettings.json",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\appsettings.json",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-31T09:46:09.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "admin-dashboard.component.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-05T08:41:36.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "20250807080306_UpdateContractNavigationNullable.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250807080306_UpdateContractNavigationNullable.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Migrations\\20250807080306_UpdateContractNavigationNullable.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250807080306_UpdateContractNavigationNullable.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Migrations\\20250807080306_UpdateContractNavigationNullable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T08:03:06.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Models\\Notification.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Models\\Notification.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:27:04.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "room-management.component.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\room-management\\room-management.component.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-06T08:10:10.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "20250806090328_UpdateRoomContractsNullable.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250806090328_UpdateRoomContractsNullable.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Migrations\\20250806090328_UpdateRoomContractsNullable.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250806090328_UpdateRoomContractsNullable.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Migrations\\20250806090328_UpdateRoomContractsNullable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T09:03:28.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "admin-dashboard.component.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\admin-dashboard\\admin-dashboard.component.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-05T08:42:03.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "app.component.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.component.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\app.component.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.component.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\app.component.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-04T08:44:59.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "app.component.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.component.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\app.component.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.component.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\app.component.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-04T08:45:01.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "main.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\main.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\main.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\main.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\main.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-01T08:41:32.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "app.component.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.component.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\app.component.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.component.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\app.component.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-04T08:44:56.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "dashboard-overview.component.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.css",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-05T09:13:53.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "dashboard-overview.component.html",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.html",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.html",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.html",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.html",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-05T08:45:22.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "dashboard-overview.component.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-05T08:48:12.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "dashboard-overview.component.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\components\\dashboard-overview\\dashboard-overview.component.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-05T08:47:16.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "app.module.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.module.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\app.module.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\app.module.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\app.module.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-04T08:45:03.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\index.html",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\index.html",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\index.html",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-04T08:45:05.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "tenant-dashboard.component.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-05T09:26:54.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "login.component.html",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.html",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\login\\login.component.html",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.html",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\login\\login.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-04T08:59:44.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "login.component.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\login\\login.component.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\login\\login.component.css",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-04T08:57:51.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "tenant-dashboard.component.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\tenant-dashboard\\tenant-dashboard.component.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-05T08:47:54.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:28:44.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\packages.config",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\packages.config",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\packages.config",
+              "RelativeToolTip": "quanlyphongtro.client\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-01T09:01:43.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "karma.conf.js",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\karma.conf.js",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\karma.conf.js",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\karma.conf.js",
+              "RelativeToolTip": "quanlyphongtro.client\\karma.conf.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-01T09:01:44.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "aspnetcore-https.js",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\aspnetcore-https.js",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\aspnetcore-https.js",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\aspnetcore-https.js",
+              "RelativeToolTip": "quanlyphongtro.client\\aspnetcore-https.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-01T09:01:46.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\README.md",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\README.md",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\README.md",
+              "RelativeToolTip": "quanlyphongtro.client\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-08-01T09:01:40.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "angular.json",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\angular.json",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\angular.json",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\angular.json",
+              "RelativeToolTip": "quanlyphongtro.client\\angular.json",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T08:30:13.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "login.component.spec.ts",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.spec.ts",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\app\\pages\\login\\login.component.spec.ts",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\app\\pages\\login\\login.component.spec.ts",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\app\\pages\\login\\login.component.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-04T09:00:59.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "styles.css",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\styles.css",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\src\\styles.css",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\src\\styles.css",
+              "RelativeToolTip": "quanlyphongtro.client\\src\\styles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-04T08:30:56.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\.editorconfig",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\.editorconfig",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\.editorconfig",
+              "RelativeToolTip": "quanlyphongtro.client\\.editorconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-01T09:01:48.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "package.json",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\package.json",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\package.json",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\package.json",
+              "RelativeToolTip": "quanlyphongtro.client\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-01T09:01:41.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "tsconfig.json",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\tsconfig.json",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\tsconfig.json",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\tsconfig.json",
+              "RelativeToolTip": "quanlyphongtro.client\\tsconfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-01T09:01:35.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "quanlyphongtro.client.esproj",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\quanlyphongtro.client.esproj",
+              "RelativeDocumentMoniker": "quanlyphongtro.client\\quanlyphongtro.client.esproj",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\quanlyphongtro.client\\quanlyphongtro.client.esproj",
+              "RelativeToolTip": "quanlyphongtro.client\\quanlyphongtro.client.esproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-01T07:56:25.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "20250731094454_InitialCreate.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250731094454_InitialCreate.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Migrations\\20250731094454_InitialCreate.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Migrations\\20250731094454_InitialCreate.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Migrations\\20250731094454_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:44:55.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "QuanLyPhongTro.Server\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\.net\\QuanLyPhongTro\\QuanLyPhongTro.Server\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "QuanLyPhongTro.Server\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T09:17:32.454Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

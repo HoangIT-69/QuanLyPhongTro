@@ -1,0 +1,123 @@
+<div class="room-stats">
+  <div class="stat-box total">
+    <mat-icon class="stat-icon total">meeting_room</mat-icon>
+    <div class="stat-label">Tổng số phòng</div>
+    <div class="stat-value">{{ totalRooms }}</div>
+  </div>
+  <div class="stat-box available">
+    <mat-icon class="stat-icon available">check_circle</mat-icon>
+    <div class="stat-label">Phòng còn trống</div>
+    <div class="stat-value">{{ availableRooms }}</div>
+  </div>
+  <div class="stat-box rented">
+    <mat-icon class="stat-icon rented">event_busy</mat-icon>
+    <div class="stat-label">Phòng đã thuê</div>
+    <div class="stat-value">{{ rentedRooms }}</div>
+  </div>
+</div>
+
+<div class="header">
+  <h2>QUẢN LÝ PHÒNG</h2>
+  <button mat-raised-button color="primary" (click)="openAddRoom()">
+    <mat-icon>add</mat-icon> Thêm phòng
+  </button>
+</div>
+
+<mat-table [dataSource]="rooms" class="mat-elevation-z2">
+  <ng-container matColumnDef="roomCode">
+    <mat-header-cell *matHeaderCellDef> Mã phòng </mat-header-cell>
+    <mat-cell *matCellDef="let room"> {{room.roomCode}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="roomName">
+    <mat-header-cell *matHeaderCellDef> Tên phòng </mat-header-cell>
+    <mat-cell *matCellDef="let room"> {{room.roomName}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="area">
+    <mat-header-cell *matHeaderCellDef> Diện tích (m²) </mat-header-cell>
+    <mat-cell *matCellDef="let room"> {{room.area}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="price">
+    <mat-header-cell *matHeaderCellDef> Giá thuê </mat-header-cell>
+    <mat-cell *matCellDef="let room"> {{room.price | number}} đ </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="status">
+    <mat-header-cell *matHeaderCellDef> Trạng thái </mat-header-cell>
+    <mat-cell *matCellDef="let room">
+      <span [ngClass]="{'available': room.status === 'Available', 'rented': room.status === 'Rented'}">
+        {{ room.status === 'Available' ? 'Còn trống' : 'Đã thuê' }}
+      </span>
+    </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="description">
+    <mat-header-cell *matHeaderCellDef> Mô tả </mat-header-cell>
+    <mat-cell *matCellDef="let room"> {{room.description}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="floor">
+    <mat-header-cell *matHeaderCellDef> Tầng </mat-header-cell>
+    <mat-cell *matCellDef="let room"> {{room.floor}} </mat-cell>
+  </ng-container>
+  <ng-container matColumnDef="actions">
+    <mat-header-cell *matHeaderCellDef> Hành động </mat-header-cell>
+    <mat-cell *matCellDef="let room">
+      <button mat-icon-button color="accent" (click)="openEditRoom(room)">
+        <mat-icon>edit</mat-icon>
+      </button>
+      <button mat-icon-button color="warn" (click)="deleteRoom(room)">
+        <mat-icon>delete</mat-icon>
+      </button>
+    </mat-cell>
+  </ng-container>
+  <mat-header-row *matHeaderRowDef="displayedColumns"></mat-header-row>
+  <mat-row *matRowDef="let row; columns: displayedColumns;"></mat-row>
+</mat-table>
+
+
+<!-- Form thêm/sửa phòng -->
+<div *ngIf="showForm" class="room-form-overlay">
+  <div class="room-form">
+    <h3>{{ isEdit ? 'Sửa phòng' : 'Thêm phòng mới' }}</h3>
+    <form (ngSubmit)="saveRoom()">
+      <div class="form-row">
+        <mat-form-field appearance="outline">
+          <mat-label>Mã phòng</mat-label>
+          <input matInput [(ngModel)]="formRoom.roomCode" name="roomCode" required>
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Tên phòng</mat-label>
+          <input matInput [(ngModel)]="formRoom.roomName" name="roomName" required>
+        </mat-form-field>
+      </div>
+      <div class="form-row">
+        <mat-form-field appearance="outline">
+          <mat-label>Diện tích (m²)</mat-label>
+          <input matInput type="number" [(ngModel)]="formRoom.area" name="area" required>
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Giá thuê</mat-label>
+          <input matInput type="number" [(ngModel)]="formRoom.price" name="price" required>
+        </mat-form-field>
+      </div>
+      <div class="form-row">
+        <mat-form-field appearance="outline">
+          <mat-label>Trạng thái</mat-label>
+          <mat-select [(ngModel)]="formRoom.status" name="status">
+            <mat-option value="Available">Còn trống</mat-option>
+            <mat-option value="Rented">Đã thuê</mat-option>
+          </mat-select>
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Mô tả</mat-label>
+          <input matInput [(ngModel)]="formRoom.description" name="description">
+        </mat-form-field>
+        <mat-form-field appearance="outline">
+          <mat-label>Tầng</mat-label>
+          <input matInput type="number" [(ngModel)]="formRoom.floor" name="floor" required>
+        </mat-form-field>
+      </div>
+      <div class="form-actions">
+        <button mat-raised-button color="primary" type="submit">{{ isEdit ? 'Lưu' : 'Thêm' }}</button>
+        <button mat-button type="button" (click)="cancelForm()">Hủy</button>
+      </div>
+    </form>
+  </div>
+</div>
